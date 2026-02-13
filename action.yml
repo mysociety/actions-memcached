@@ -1,6 +1,6 @@
 name: 'Memcached Service'
 description: 'Memcached docker container for GitHub Actions based on Alpine'
-author: 'niden'
+author: 'mysociety'
 branding:
   icon: 'database'
   color: 'red'

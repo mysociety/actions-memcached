@@ -9,7 +9,7 @@ See [action.yml](action.yml)
 Basic:
 ```yaml
 steps:
-- uses: niden/actions-memcached@v7
+- uses: mysociety/actions-memcached@v1
 ```
 
 # License
